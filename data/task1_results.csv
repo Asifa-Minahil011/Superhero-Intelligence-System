@@ -1,0 +1,4 @@
+Model,Train Macro-F1,Accuracy,Precision Hero,Recall Hero,F1 Hero,Precision Villain,Recall Villain,F1 Villain,Macro-F1
+Baseline,0.391,0.609,0.609,1.0,0.757,0.0,0.0,0.0,0.378
+Decision Tree,0.563,0.56,0.594,0.876,0.708,0.261,0.068,0.108,0.408
+KNN,0.601,0.596,0.624,0.847,0.718,0.462,0.205,0.283,0.501
